@@ -27,4 +27,6 @@ Welcome to the MCT-1601 Component-tester wiki.
 * The tester is protected from charged devices being connected by a relay that shorts the test connections until it is ready to test the DUT.
 * Diagnostic are run on power up, to detect problems with the tester.
 
-
+## Pictures of the PCB ##
+![](https://github.com/negfberry/Component-tester/blob/master/MCT-1601-board-front.png)
+![](https://github.com/negfberry/Component-tester/blob/master/MCT-1601-board-back.png)
