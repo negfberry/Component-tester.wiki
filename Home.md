@@ -16,7 +16,7 @@ Welcome to the MCT-1601 Component-tester wiki.
 
 ## Passive devices: ###
 * Displays pinout.
-* Detects and measures resistors, from 0Ω to 100Ω.
+* Detects and measures resistors, from 0Ω to 100MΩ.
 * Detects and measures capacitors, from 25pF to 100mF.
 * Detects and measures inductors, from 10µH to 20H.
 
