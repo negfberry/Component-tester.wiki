@@ -7,12 +7,12 @@ Welcome to the MCT-1601 Component-tester wiki.
 * Detects NPN and PNP bipolar transistors (BJTs), N-channel and P-Channel metal oxide silicon field effect transistors (MOSFETs) junction field effect transistors (JFETs), N-channel and P-channel insulated gate bipolar transistors (IGBTs), thyristors, triacs, and diodes.
 * For BJTs, displays current gain (h<sub>FE</sub>), base-emitter voltage drop (V<sub>BE</sub>), and collector-emitter leakage current (I<sub>CEO</sub>).
 * Identifies BJT Darlington pair transistors.
-* For FETs, displays the threshold voltage (V<sub>gs(th)</sub>).
-* For IGBTs, the gate voltage must be less than 5V.
+* For MOSFETs, displays the threshold voltage (V<sub>gs(th)</sub>), and the gate-source capacitance (C<sub>gs</sub>).
+* For IGBTs, the gate voltage must be less than 5V. The tester displays the threshold voltage (V<sub>gs(th)</sub>), and the gate-emitter capacitance (C<sub>ge</sub>).
 * For thyristors and triacs the latching and holding currents must be less than 6mA.
 * For diodes, displays forward voltage drop (V<sub>F</sub>), low forward voltage drop (V<sub>F LOW</sub>), reverse leakage current (I<sub>R</sub>), and capacitance (C). 
 * LEDs are detected as diodes, with higher than normal V<sub>F</sub>.
-* Zener diodes are detected, but only as diodes.
+* Zener diodes are detected, but only as diodes (detection of Zeners < 5V is coming).
 
 ## Passive devices: ###
 * Displays pinout.
