@@ -22,8 +22,8 @@ Welcome to the MCT-1601 Component-tester wiki.
 
 ## Features ##
 * Push to test mode - press the test button to test the device under test (DUT).
-* <nowiki>Continuous test mode - press and hold the test button for >= 1 seconds, and < 5 seconds and the tester will repeat tests indefinitely. To stop testing, press and hold the test button until a message is displayed telling you that it is leaving continuous mode.</nowiki>
-* Calibration mode - press and hold the test button for >= 5 seconds. Calibration will proceed, and results and instructions for what you need to do will be displayed. Calibration data will be saved in non-volatile memory,
+* Continuous test mode - press  the continuous test button and the tester will repeat tests indefinitely. To stop testing, press and hold the continuous test button until a message is displayed telling you that the tester is leaving continuous mode.
+* Calibration mode - press the calibration button. Calibration will proceed, and results and instructions for what you need to do will be displayed. Calibration data will be saved in non-volatile memory,
 * The tester is protected from charged devices being connected by a relay that shorts the test connections until it is ready to test the DUT.
 * Diagnostic are run on power up, to detect problems with the tester.
 
