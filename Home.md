@@ -4,7 +4,7 @@ Welcome to the MCT-1601 Component-tester wiki.
 ## Supported devices ##
 ### Active devices: ###
 * Displays pinout.
-* Detects NPN and PNP bipolar transistors (BJTs), N-channel and P-Channel metal oxide silicon field effect transistors (MOSFETs) junction field effect transistors (JFETs), N-channel and P-channel insulated gate bipolar transistors (IGBTs), thyristors, triacs, and diodes.
+* Detects NPN and PNP bipolar transistors (BJTs), N-channel and P-Channel metal oxide silicon field effect transistors (MOSFETs) (both enhancement and depletion mode),  junction field effect transistors (JFETs), insulated gate bipolar transistors (IGBTs), thyristors, triacs, and diodes.
 * For BJTs, displays current gain (h<sub>FE</sub>), base-emitter voltage drop (V<sub>BE</sub>), and collector-emitter leakage current (I<sub>CEO</sub>).
 * Identifies BJT Darlington pair transistors.
 * For MOSFETs, displays the threshold voltage (V<sub>gs(th)</sub>), and the gate-source capacitance (C<sub>gs</sub>).
@@ -12,8 +12,8 @@ Welcome to the MCT-1601 Component-tester wiki.
 * For thyristors and triacs the latching and holding currents must be less than 6mA.
 * For diodes, displays forward voltage drop (V<sub>F</sub>), low forward voltage drop (V<sub>F LOW</sub>), reverse leakage current (I<sub>R</sub>), and capacitance (C).
 * LEDs are detected as diodes, with higher than normal V<sub>F</sub>.
-* Detects double diodes.
-* Zener diodes are detected, but only those with a Zener voltage less than 5V.
+* Detects double diodes (common anode, common cathode, series, and inverse-parallel). Displays forward voltage drop for the first diode (V<sub>F</sub>(a)), and forward voltage drop for the second diode (V<sub>F</sub>(b)).
+* Zener diodes are detected, but only those with a Zener voltage less than 5V. Displays forward voltage drop (V<sub>F</sub>), Zener voltage (V<sub>Z</sub>), and and capacitance (C).
 
 ## Passive devices: ###
 * Displays pinout.
