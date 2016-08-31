@@ -4,7 +4,7 @@ Welcome to the MCT-1601 Component-tester wiki.
 ## Supported devices ##
 ### Active devices: ###
 * Displays pinout.
-* Detects NPN and PNP bipolar transistors (BJTs), N-channel and P-Channel metal oxide silicon field effect transistors (MOSFETs) (both enhancement and depletion mode), N-channel and P-Channel junction field effect transistors (JFETs), insulated gate bipolar transistors (IGBTs), thyristors, triacs, and diodes.
+* Detects NPN and PNP bipolar transistors (BJTs), N-channel and P-channel metal oxide silicon field effect transistors (MOSFETs) (both enhancement and depletion mode), N-channel and P-channel junction field effect transistors (JFETs), insulated gate bipolar transistors (IGBTs), thyristors, triacs, and diodes.
 * For BJTs, displays current gain (h<sub>FE</sub>), base-emitter voltage drop (V<sub>BE</sub>), and collector-emitter leakage current (I<sub>CEO</sub>).
 * Identifies BJT Darlington pair transistors.
 * For MOSFETs, displays the threshold voltage (V<sub>gs(th)</sub>), and the gate-source capacitance (C<sub>gs</sub>).
